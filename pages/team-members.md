@@ -42,7 +42,7 @@ quote_author: "Henry Ford"
       <div class="team-sq-role">Project Associate (Product Development)</div>
       <div class="team-tags">
         <span class="team-tag">ViBe</span>
-        <span class="team-tag">Samagama</span>
+        <span class="team-tag">Samagra</span>
       </div>
       <div class="team-links">
         <a href="https://github.com/adityabmv" class="team-link team-link-gh" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> adityabmv</a>
@@ -65,11 +65,7 @@ quote_author: "Henry Ford"
     <div class="team-sq-card">
       {% include team-photo.html name="meenakshi-v" alt="Meenakshi V" %}
       <div class="team-sq-name">Meenakshi V</div>
-      <div class="team-sq-role">AI Skill Development Lead &amp; Research Scholar</div>
-      <div class="team-tags">
-        <span class="team-tag">ViBe</span>
-        <span class="team-tag">Samagama</span>
-      </div>
+      <div class="team-sq-role">Research Scholar</div>
       <div class="team-links">
         <a href="https://github.com/MeenakshiArunsankar" class="team-link team-link-gh" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> MeenakshiArunsankar</a>
       </div>
@@ -96,6 +92,7 @@ quote_author: "Henry Ford"
       <div class="team-tags">
         <span class="team-tag">GuruSetu</span>
         <span class="team-tag">CBPAI</span>
+        <span class="team-tag">Samagama</span>
       </div>
       <div class="team-links">
         <a href="https://www.linkedin.com/in/pavani-ayinampudi/" class="team-link team-link-li" target="_blank" rel="noopener"><i class="ph ph-linkedin-logo"></i> pavani-ayinampudi</a>
@@ -168,12 +165,6 @@ quote_author: "Henry Ford"
   <div class="team-sq-grid">
 
     <div class="team-sq-card team-sq-card-ops">
-      {% include team-photo.html name="atul" alt="Atul Kumar" %}
-      <div class="team-sq-name">Atul Kumar</div>
-      <div class="team-sq-role">Video Editor</div>
-    </div>
-
-    <div class="team-sq-card team-sq-card-ops">
       {% include team-photo.html name="harshdeep" alt="Harshdeep" %}
       <div class="team-sq-name">Harshdeep</div>
       <div class="team-sq-role">Operations &amp; Coordination</div>
@@ -189,6 +180,20 @@ quote_author: "Henry Ford"
       {% include team-photo.html name="rajan-gupta" alt="Rajan Gupta" %}
       <div class="team-sq-name">Rajan Gupta</div>
       <div class="team-sq-role">Operations &amp; Support</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Past contributors -->
+<div class="team-section team-ops-section">
+  <h2 class="team-section-h"><i class="ph ph-users-three"></i> Our Past Contributors</h2>
+  <div class="team-sq-grid">
+
+    <div class="team-sq-card team-sq-card-ops">
+      {% include team-photo.html name="atul" alt="Atul Kumar" %}
+      <div class="team-sq-name">Atul Kumar</div>
+      <div class="team-sq-role">Former Video Editor</div>
     </div>
 
   </div>
