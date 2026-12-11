@@ -6,105 +6,111 @@ permalink: /initiatives/minor-in-ai/
 
 <div class="initiative-page-hero">
   <a href="{{ site.baseurl }}/lab_initiatives/" class="initiative-back"><i class="ph ph-arrow-left"></i> Lab Initiatives</a>
-  <p class="story-label"><i class="ph ph-brain"></i> Lab Initiative</p>
+  <p class="story-label"><i class="ph ph-graduation-cap"></i> Lab Initiative</p>
   <h1 class="initiative-page-h">Minor in AI</h1>
-  <p class="initiative-page-tag">A nine-month, 15-credit programme in Artificial Intelligence, delivered by IIT Ropar.</p>
+  <p class="initiative-page-tag">An 18-credit programme in Artificial Intelligence, offered by IIT Ropar in collaboration with SASTRA Deemed University.</p>
 </div>
 
-The Minor in Artificial Intelligence (AI) is delivered by IIT Ropar, and four batches of the programme have been completed. The programme is designed to give learners from diverse academic and professional backgrounds both foundational and advanced knowledge in AI. It is currently being offered to university students.
+The Minor in Artificial Intelligence, offered by IIT Ropar in collaboration with SASTRA Deemed University, is an 18-credit programme designed to build a strong and progressive foundation in AI for engineering students across disciplines. It enables students to understand how intelligent systems work, identify opportunities for applying AI in their respective domains and develop reliable AI-driven solutions to real-world problems.
 
-The programme is open to learners from all backgrounds. The only eligibility is completion of 12th grade, and no prior coding experience is required.
-
-<div class="mai-stats">
-  <div class="mai-stat"><span class="mai-stat-n">9</span><span class="mai-stat-l">months, across two semesters</span></div>
-  <div class="mai-stat"><span class="mai-stat-n">15</span><span class="mai-stat-l">credits</span></div>
-  <div class="mai-stat"><span class="mai-stat-n">5</span><span class="mai-stat-l">modules</span></div>
-  <div class="mai-stat"><span class="mai-stat-n">4</span><span class="mai-stat-l">batches completed</span></div>
+<div class="mnai-stats">
+  <div class="mnai-stat"><span class="mnai-stat-n">18</span><span class="mnai-stat-l">credits</span></div>
+  <div class="mnai-stat"><span class="mnai-stat-n">Weekly</span><span class="mnai-stat-l">interactive sessions</span></div>
+  <div class="mnai-stat"><span class="mnai-stat-n">ViBe</span><span class="mnai-stat-l">delivered virtually</span></div>
+  <div class="mnai-stat"><span class="mnai-stat-n">1</span><span class="mnai-stat-l">project on a practical problem</span></div>
 </div>
 
----
+### What the programme emphasizes
 
-## What learners cover
-
-The programme aims to equip participants with the skills and knowledge to apply AI effectively in real-world contexts. It begins with a foundation before moving on to advanced topics.
-
-<div class="mai-tracks">
-  <div class="mai-track">
-    <div class="mai-track-head"><i class="ph ph-stairs"></i> Foundation</div>
-    <p>Introduced first, before learners progress to advanced topics.</p>
-    <div class="mai-chips">
-      <span>Programming</span><span>Mathematics</span><span>Prompt programming</span><span>Data handling</span>
-    </div>
-  </div>
-  <div class="mai-track">
-    <div class="mai-track-head"><i class="ph ph-graph"></i> Core and advanced AI</div>
-    <p>The curriculum covers:</p>
-    <div class="mai-chips">
-      <span>Python programming</span><span>Mathematics for machine learning</span><span>Data science</span>
-      <span>Supervised learning</span><span>Unsupervised learning</span><span>Semi-supervised learning</span>
-      <span>Reinforcement learning</span><span>Neural networks</span><span>Deep learning</span>
-      <span>Large language models</span><span>NLP</span><span>Computer vision</span>
-    </div>
-  </div>
-</div>
-
-### Tools learners work with
-
-<div class="mai-chips mai-tools">
-  <span>Python</span><span>NumPy</span><span>Pandas</span><span>scikit-learn</span><span>TensorFlow</span>
-  <span>Hugging Face Transformers</span><span>Jupyter</span><span>Google Colab</span>
+<div class="mnai-chips">
+  <span><i class="ph ph-lightbulb"></i> Conceptual understanding</span>
+  <span><i class="ph ph-magnifying-glass"></i> Analytical thinking</span>
+  <span><i class="ph ph-wrench"></i> Practical problem-solving</span>
+  <span><i class="ph ph-scales"></i> Informed decision-making</span>
 </div>
 
 ---
 
 ## How it is taught
 
-The course spans five modules over two semesters.
+The programme adopts a case-study-based pedagogy, where students explore concepts through real-world scenarios, interactive activities and guided experimentation. The learning experience is designed to encourage exploration, independent thinking and the practical application of knowledge.
 
-<div class="mai-teach">
-  <div class="mai-teach-card">
-    <div class="mai-teach-icon"><i class="ph ph-book-open-text"></i></div>
-    <div class="mai-teach-name">Case study approach</div>
-    <p>The course is designed using a case study approach.</p>
+<div class="mnai-teach">
+  <div class="mnai-teach-card">
+    <div class="mnai-teach-icon"><i class="ph ph-book-open-text"></i></div>
+    <div class="mnai-teach-name">Case studies</div>
+    <p>Concepts explored through real-world scenarios, interactive activities and guided experimentation.</p>
   </div>
-  <div class="mai-teach-card">
-    <div class="mai-teach-icon"><i class="ph ph-list-checks"></i></div>
-    <div class="mai-teach-name">Seven-dimension SOP</div>
-    <p>Course masters adhere to a seven-dimension standard operating procedure.</p>
+  <div class="mnai-teach-card">
+    <div class="mnai-teach-icon"><i class="ph ph-monitor-play"></i></div>
+    <div class="mnai-teach-name">Recorded videos and special lectures</div>
+    <p>Delivered virtually through the ViBe platform.</p>
   </div>
-  <div class="mai-teach-card">
-    <div class="mai-teach-icon"><i class="ph ph-users-three"></i></div>
-    <div class="mai-teach-name">Engagement around each class</div>
-    <p>Pre-class notes, post-class notes, enabling activities, and LMS-supported extended learning.</p>
+  <div class="mnai-teach-card">
+    <div class="mnai-teach-icon"><i class="ph ph-users-three"></i></div>
+    <div class="mnai-teach-name">Interactive sessions</div>
+    <p>Held every week, alongside the recorded video sessions and special lectures.</p>
+  </div>
+  <div class="mnai-teach-card">
+    <div class="mnai-teach-icon"><i class="ph ph-toolbox"></i></div>
+    <div class="mnai-teach-name">Project</div>
+    <p>Brings together the learning to address a practical problem.</p>
   </div>
 </div>
 
-<p class="mai-note">Together, this provides a comprehensive learning experience combining foundational concepts, advanced AI topics, and practical application.</p>
+---
+
+## How the curriculum progresses
+
+<div class="mnai-flow">
+  <div class="mnai-flow-bar">
+    <div class="mnai-seg mnai-seg-1"></div>
+    <div class="mnai-seg mnai-seg-2"></div>
+    <div class="mnai-seg mnai-seg-3"></div>
+  </div>
+  <div class="mnai-steps">
+    <div class="mnai-step">
+      <div class="mnai-step-head"><span class="mnai-step-n">1</span> Foundations</div>
+      <div class="mnai-step-chips"><span>Mathematics</span><span>Statistics</span><span>Programming</span><span>Data analysis</span></div>
+    </div>
+    <div class="mnai-step">
+      <div class="mnai-step-head"><span class="mnai-step-n">2</span> Machine learning and deep learning</div>
+      <div class="mnai-step-chips"><span>Working with data</span><span>Finding patterns</span><span>Predictive models</span><span>Evaluating reliability</span><span>Principles of machine intelligence</span></div>
+    </div>
+    <div class="mnai-step">
+      <div class="mnai-step-head"><span class="mnai-step-n">3</span> Advanced AI systems</div>
+      <div class="mnai-step-chips"><span>Large language models</span><span>Computer vision</span><span>Natural language processing</span><span>Agentic AI</span></div>
+    </div>
+  </div>
+</div>
+
+<p class="mnai-note">The programme prepares students to move beyond being users of AI tools towards becoming informed practitioners capable of designing, building and critically evaluating intelligent systems.</p>
 
 <style>
 /* ── Minor in AI page ──
-   Scoped to this page only. Every class is prefixed mai- so nothing here can
-   affect the rest of the site. Colours match the site palette:
-   #e48f38 orange, #42a6ac teal, #1a1a1a ink, #efefec grey, #e2e2de border. */
+   Scoped to this page only. Every class is prefixed mnai- so nothing here can
+   affect the rest of the site (the Major in AI page uses mai-). Colours match
+   the site palette: #e48f38 orange, #42a6ac teal, #1a1a1a ink, #efefec grey,
+   #e2e2de border. */
 
-.mai-stats {
+.mnai-stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1rem;
   margin: 2rem 0;
 }
-.mai-stat {
+.mnai-stat {
   border-top: 2px solid #1a1a1a;
   padding-top: 0.7rem;
 }
-.mai-stat-n {
+.mnai-stat-n {
   display: block;
   font-size: 1.5rem;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: #1a1a1a;
 }
-.mai-stat-l {
+.mnai-stat-l {
   display: block;
   font-size: 0.78rem;
   color: #666;
@@ -112,65 +118,44 @@ The course spans five modules over two semesters.
   margin-top: 0.2rem;
 }
 
-.mai-tracks {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 1rem;
-  margin: 1.8rem 0;
-}
-.mai-track {
-  border: 1px solid #e2e2de;
-  border-radius: 8px;
-  background: #fff;
-  padding: 1.3rem 1.2rem;
-}
-.mai-track-head {
-  font-weight: 600;
-  font-size: 1rem;
-  color: #1a1a1a;
-  margin-bottom: 0.35rem;
-}
-.mai-track-head i { color: #e48f38; margin-right: 0.35rem; }
-.mai-track p {
-  font-size: 0.83rem;
-  color: #555;
-  line-height: 1.6;
-  margin: 0 0 0.9rem 0;
-}
-
-.mai-chips {
+.mnai-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: 0.5rem;
+  margin: 1rem 0 1.8rem 0;
 }
-.mai-chips span {
-  font-size: 0.78rem;
+.mnai-chips span {
+  font-size: 0.83rem;
   color: #1a1a1a;
-  background: #efefec;
-  border-radius: 999px;
-  padding: 0.25rem 0.7rem;
-  line-height: 1.4;
-}
-.mai-tools { margin: 1rem 0 1.8rem 0; }
-.mai-tools span {
   background: #fff;
-  border: 1px solid #42a6ac;
-  color: #2c7479;
+  border: 1px solid #e2e2de;
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  line-height: 1.4;
+  transition: border-color 0.15s, background 0.15s;
 }
+.mnai-chips span i { color: #e48f38; margin-right: 0.3rem; }
+.mnai-chips span:hover { border-color: #e48f38; background: #fdf6ee; }
 
-.mai-teach {
+.mnai-teach {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
   margin: 1.8rem 0;
 }
-.mai-teach-card {
+.mnai-teach-card {
   border: 1px solid #e2e2de;
   border-radius: 8px;
   background: #fff;
   padding: 1.3rem 1.2rem;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
 }
-.mai-teach-icon {
+.mnai-teach-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border-color: #42a6ac;
+}
+.mnai-teach-icon {
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -181,21 +166,82 @@ The course spans five modules over two semesters.
   font-size: 1.25rem;
   color: #1a1a1a;
   margin-bottom: 0.8rem;
+  transition: background 0.15s, color 0.15s;
 }
-.mai-teach-name {
+.mnai-teach-card:hover .mnai-teach-icon { background: #42a6ac; color: #fff; }
+.mnai-teach-name {
   font-weight: 600;
   font-size: 1rem;
   color: #1a1a1a;
   margin-bottom: 0.35rem;
 }
-.mai-teach-card p {
+.mnai-teach-card p {
   font-size: 0.83rem;
   color: #555;
   line-height: 1.6;
   margin: 0;
 }
 
-.mai-note {
+.mnai-flow { margin: 1.8rem 0; }
+.mnai-flow-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.mnai-seg { height: 6px; border-radius: 3px; }
+.mnai-seg-1 { background: #f3cfa6; }
+.mnai-seg-2 { background: #e48f38; }
+.mnai-seg-3 { background: #42a6ac; }
+.mnai-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.mnai-step {
+  border: 1px solid #e2e2de;
+  border-radius: 8px;
+  background: #fff;
+  padding: 1rem;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.mnai-step:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+.mnai-step-head {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  margin-bottom: 0.7rem;
+}
+.mnai-step-n {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 0.72rem;
+  margin-right: 0.3rem;
+}
+.mnai-step-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.mnai-step-chips span {
+  font-size: 0.75rem;
+  color: #1a1a1a;
+  background: #efefec;
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+  line-height: 1.4;
+}
+
+.mnai-note {
   font-size: 0.88rem;
   color: #444;
   border-left: 3px solid #e48f38;
@@ -204,7 +250,9 @@ The course spans five modules over two semesters.
 }
 
 @media (max-width: 800px) {
-  .mai-stats { grid-template-columns: repeat(2, 1fr); }
-  .mai-tracks, .mai-teach { grid-template-columns: 1fr; }
+  .mnai-stats { grid-template-columns: repeat(2, 1fr); }
+  .mnai-teach { grid-template-columns: 1fr; }
+  .mnai-flow-bar { display: none; }
+  .mnai-steps { grid-template-columns: 1fr; }
 }
 </style>
