@@ -48,11 +48,20 @@ Vicharanashala works at the intersection of pedagogy, technology, and reflective
     </div>
   </a>
 
-  <a href="{{ site.baseurl }}/initiatives/minor-in-ai/" class="initiative-card">
+  <a href="{{ site.baseurl }}/initiatives/major-in-ai/" class="initiative-card">
     <div class="initiative-card-icon"><i class="ph ph-brain"></i></div>
     <div class="initiative-card-body">
-      <div class="initiative-card-title">Minor in AI</div>
+      <div class="initiative-card-title">Major in AI</div>
       <p class="initiative-card-desc">A nine-month, 15-credit programme in Artificial Intelligence from IIT Ropar, open to anyone who has completed 12th grade — no prior coding needed. Four batches completed, from Python foundations to deep learning, LLMs and computer vision. Currently offered to university students.</p>
+      <span class="initiative-card-link">Explore Major in AI →</span>
+    </div>
+  </a>
+
+  <a href="{{ site.baseurl }}/initiatives/minor-in-ai/" class="initiative-card">
+    <div class="initiative-card-icon"><i class="ph ph-graduation-cap"></i></div>
+    <div class="initiative-card-body">
+      <div class="initiative-card-title">Minor in AI</div>
+      <p class="initiative-card-desc">An 18-credit programme offered by IIT Ropar in collaboration with SASTRA Deemed University, building a strong and progressive foundation in AI for engineering students across disciplines. Case-study based and delivered virtually through the ViBe platform, with a project on a practical problem.</p>
       <span class="initiative-card-link">Explore Minor in AI →</span>
     </div>
   </a>
