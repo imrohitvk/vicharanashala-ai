@@ -88,7 +88,7 @@ quote_author: "Henry Ford"
     <div class="team-sq-card">
       {% include team-photo.html name="pavani-ayinampudi" alt="Pavani Ayinampudi" %}
       <div class="team-sq-name">Pavani Ayinampudi</div>
-      <div class="team-sq-role">Learning Innovation &amp; Process Architect</div>
+      <div class="team-sq-role">Program Architect</div>
       <div class="team-tags">
         <span class="team-tag">GuruSetu</span>
         <span class="team-tag">CBPAI</span>
