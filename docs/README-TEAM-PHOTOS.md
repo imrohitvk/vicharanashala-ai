@@ -24,8 +24,8 @@ your card on the Team page picks it up by itself.
 | Rohit Sharma | `rohit-sharma.jpg` | |
 | Sakshi Sharma | `sakshi-sharma.jpg` | |
 | Shivam Gurjar | `shivam-gurjar.png` | yes |
-| Atul Kumar | `atul.jpg` | |
 | Harshdeep | `harshdeep.jpg` | |
+| Atul Kumar (Past Contributor) | `atul.jpg` | |
 | Meenakshi Kalotra | `meenakshi-kalotra.jpg` | |
 | Rajan Gupta | `rajan-gupta.jpg` | |
 

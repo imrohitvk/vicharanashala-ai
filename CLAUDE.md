@@ -151,7 +151,7 @@ The website lead (currently Pavani) owns the content. This list may be out of da
 - **Transparent logo PNG** — needed to place the full Vicharanashala logo cleanly on light backgrounds
 - **Video links** — Frame.io videos to be uploaded to YouTube, then embedded via `_includes/youtube.html`
 - **Vi-Sakha** — removed from pages/products.md (superseded by Samagama).
-- **Team page** — ops team bios needed for Atul, Harshdeep, Meenakshi Kalotra, Rajan Gupta. Roles for last 3 are placeholder — confirm with the website lead. All cards have photo placeholders; photos go in `assets/images/team/`.
+- **Team page** — ops team bios needed for Harshdeep, Meenakshi Kalotra, Rajan Gupta. Roles for all 3 are placeholder — confirm with the website lead. All cards have photo placeholders; photos go in `assets/images/team/`.
 - **Team LinkedIn links** — Sudarshan: sudarshan-iyengar-3560b8145, Pavani: pavani-ayinampudi, Prakash: prakash-hegade-16879917, Rohit: imrohitvk — all live.
 - **Year recap video** — `Year_Recap_2.mp4` (72MB, held by the website lead). Upload to YouTube, share URL here. Goes on homepage between "How We Work" and Testimonials sections.
 
