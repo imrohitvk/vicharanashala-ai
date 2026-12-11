@@ -103,7 +103,7 @@ quote_author: "Henry Ford"
     <div class="team-sq-card">
       {% include team-photo.html name="prakash-hegade" alt="Prakash Hegade" %}
       <div class="team-sq-name">Prakash Hegade</div>
-      <div class="team-sq-role">Instruction Systems Scientist</div>
+      <div class="team-sq-role">Learning Systems Scientist</div>
       <div class="team-tags">
         <span class="team-tag">AI Courses</span>
         <span class="team-tag">PyBe</span>
