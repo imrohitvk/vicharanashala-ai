@@ -56,3 +56,15 @@
   detail: "Distinguished lecture and fireside chat, \"AI topped JEE. Now what?\", in Senate Hall"
   type: visit
   date: "November 2026"
+
+- caption: "National Wellbeing Conclave 2026 — GuruSetu Launch"
+  detail: "GuruSetu launched at the Ministry of Education's National Wellbeing Conclave at IIT Ropar"
+  type: conference
+  date: "December 2026"
+  gallery:
+    - gurusetu-launch-1.jpeg
+    - gurusetu-launch-2.jpeg
+    - gurusetu-launch-3.jpeg
+    - gurusetu-launch-4.jpeg
+    - gurusetu-launch-5.jpeg
+    - gurusetu-launch-6.jpeg
