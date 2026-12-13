@@ -57,11 +57,12 @@
   type: visit
   date: "November 2026"
 
-- caption: "National Wellbeing Conclave 2026 — GuruSetu Launch"
-  detail: "GuruSetu launched at the Ministry of Education's National Wellbeing Conclave at IIT Ropar"
+- caption: "3rd National Wellbeing Conclave 2026 — GuruSetu Launch"
+  detail: "GuruSetu launched at the Ministry of Education's 3rd National Wellbeing Conclave at IIT Ropar"
   type: conference
   date: "December 2026"
   gallery:
+    - gurusetu-launch-stage.jpeg
     - gurusetu-launch-1.jpeg
     - gurusetu-launch-2.jpeg
     - gurusetu-launch-3.jpeg
