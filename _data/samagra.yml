@@ -1,0 +1,53 @@
+# Samagra: AI Crafting Programme
+# Edit this file to update the numbers, modules and live sessions on /initiatives/samagra/.
+
+stats:
+  - number: "100"
+    label: "days of building"
+  - number: "350+"
+    label: "learners in the first batch"
+  - number: "5"
+    label: "modules released"
+  - number: "13"
+    label: "live sessions held"
+
+modules:
+  - name: "The Philosophy Behind the Programme"
+    desc: "Why build with AI at all, and what changes when the machine can write the code for you."
+  - name: "Taking the First Flight"
+    desc: "Set up an AI coding tool and build a first To-Do app, one small decision at a time."
+  - name: "Code Journaling"
+    desc: "Organise, store and share code with GitHub. Then make the To-Do app smarter: data exploration, train-test split, model building, verification."
+  - name: "CCD: Create, Criticize and Design"
+    desc: "Make something, question it honestly, and design the next version better."
+  - name: "Spec-Driven Development"
+    desc: "Write down what the software must do before asking AI to build it."
+
+# Live sessions, 8 PM IST on Zoom. Newest last.
+sessions:
+  - date: "7 Nov 2026"
+    title: "First live session with Prof. Sudarshan"
+  - date: "10 Nov 2026"
+    title: "OpenCode + BigPickle setup"
+  - date: "13 Nov 2026"
+    title: "To-Do-ing"
+  - date: "16 Nov 2026"
+    title: "Samagra notes discussion"
+  - date: "18 Nov 2026"
+    title: "Scooby-Dooby-Do's To-Do"
+  - date: "20 Nov 2026"
+    title: "The Good, the Bad, and the Git"
+  - date: "23 Nov 2026"
+    title: "Everything, Everywhere, All at Once"
+  - date: "25 Nov 2026"
+    title: "Starting from Zero"
+  - date: "3 Dec 2026"
+    title: "We Asked a 100 People"
+  - date: "4 Dec 2026"
+    title: "Models Take a Ramp Walk"
+  - date: "8 Dec 2026"
+    title: "Fantastic Features and Where to Find Them"
+  - date: "9 Dec 2026"
+    title: "Licence to Learn"
+  - date: "11 Dec 2026"
+    title: "Build Small, Listen Hard"

@@ -137,7 +137,7 @@ fetch('{{ site.baseurl }}/assets/data/india.geojson')
     <div class="tl-item">
       <div class="tl-icon">🎓</div>
       <div class="tl-date">February 2025</div>
-      <div class="tl-title">GuruSetu Launched</div>
+      <div class="tl-title">GuruSetu Pilot Launched</div>
       <div class="tl-desc">A re-envisioned ARPIT initiative built on nine thematic pillars, bringing together insights from experts grounded in real classroom experience.</div>
     </div>
 
@@ -204,11 +204,25 @@ fetch('{{ site.baseurl }}/assets/data/india.geojson')
       <div class="tl-desc">A faculty development programme for educators across the country launched on 5 September — eight weeks of self-paced learning with live support, applications open year-round.</div>
     </div>
 
+    <div class="tl-item">
+      <div class="tl-icon">🛠️</div>
+      <div class="tl-date">November 2026</div>
+      <div class="tl-title">Samagra: 100 Days of Building with AI</div>
+      <div class="tl-desc">Why watch one more coding tutorial when you could ship real software? <strong>Samagra</strong>, the AI Crafting Programme, opened its first batch to 350+ learners, building with AI from day one.</div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-icon">🌉</div>
+      <div class="tl-date">December 2026</div>
+      <div class="tl-title">GuruSetu Goes Live for the Nation</div>
+      <div class="tl-desc">After the pilot, the official <strong>GuruSetu</strong> launched: faculty development under the Ministry of Education's Malaviya Mission, self-paced, personalised and open to educators everywhere. Explore it at <a href="https://gurusetu.com" target="_blank" rel="noopener">gurusetu.com</a>.</div>
+    </div>
+
     <div class="tl-item tl-next">
       <div class="tl-icon tl-next-icon"><span class="tl-pulse-ring"></span>→</div>
       <div class="tl-date">Coming Up</div>
       <div class="tl-title">What's Next?</div>
-      <div class="tl-desc">Two things are taking shape — <strong>Samagra</strong>, a credited internship; and <strong>Teacharcha</strong>, a community space for teachers. The story is still being written.</div>
+      <div class="tl-desc"><strong>Teacharcha</strong>, a community space for teachers, is taking shape. The story is still being written.</div>
     </div>
 
   </div>
@@ -307,6 +321,15 @@ fetch('{{ site.baseurl }}/assets/data/india.geojson')
   color: #555;
   max-width: 560px;
 }
+
+.tl-desc a {
+  color: #1a1a1a;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #42a6ac;
+  text-underline-offset: 3px;
+}
+.tl-desc a:hover { color: #42a6ac; }
 
 .tl-next-icon {
   position: relative;
