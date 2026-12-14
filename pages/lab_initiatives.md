@@ -30,6 +30,15 @@ Vicharanashala works at the intersection of pedagogy, technology, and reflective
     </div>
   </a>
 
+  <a href="{{ site.baseurl }}/initiatives/samagra/" class="initiative-card">
+    <div class="initiative-card-icon"><i class="ph ph-hammer"></i></div>
+    <div class="initiative-card-body">
+      <div class="initiative-card-title">Samagra</div>
+      <p class="initiative-card-desc">The AI Crafting Programme: 100 days of building real software with AI. Learners start with a conversation with Yaksha, learn on ViBe, and build together through live sessions and a daily co-working room.</p>
+      <span class="initiative-card-link">Explore Samagra →</span>
+    </div>
+  </a>
+
   <a href="{{ site.baseurl }}/initiatives/global-speaker-series/" class="initiative-card">
     <div class="initiative-card-icon"><i class="ph ph-globe"></i></div>
     <div class="initiative-card-body">
