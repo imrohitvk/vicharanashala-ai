@@ -45,17 +45,24 @@
     - bodhan-conclave-2.jpeg
     - bodhan-conclave-3.jpeg
 
-- image: ravi-sundaram-visit.jpeg
-  caption: "Visit from Prof. Ravi Sundaram"
+- caption: "Visit from Prof. Ravi Sundaram"
   detail: "Northeastern University, Boston — Freedom 250 talk, \"How Many Heads Do We Still Need?\""
   type: visit
   date: "October 2026"
+  gallery:
+    - ravi-sundaram-visit.jpeg
+    - ravi-sundaram-visit-2.jpeg
 
-- image: ravi-sundaram-pandu-rangan-visit.jpeg
-  caption: "Visit from Prof. Ravi Sundaram and Prof. C. Pandu Rangan"
+- caption: "Visit from Prof. Ravi Sundaram and Prof. C. Pandu Rangan"
   detail: "Distinguished lecture and fireside chat, \"AI topped JEE. Now what?\", in Senate Hall"
   type: visit
   date: "November 2026"
+  gallery:
+    - ravi-sundaram-pandu-rangan-visit.jpeg
+    - ravi-sundaram-pandu-rangan-visit-2.jpeg
+    - ravi-sundaram-pandu-rangan-visit-3.jpeg
+    - ravi-sundaram-pandu-rangan-visit-4.jpeg
+    - ravi-sundaram-pandu-rangan-visit-5.jpeg
 
 - caption: "3rd National Wellbeing Conclave 2026 — GuruSetu Launch"
   detail: "GuruSetu launched at the Ministry of Education's 3rd National Wellbeing Conclave at IIT Ropar"
