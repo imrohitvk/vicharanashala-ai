@@ -53,6 +53,12 @@
     - ravi-sundaram-visit.jpeg
     - ravi-sundaram-visit-2.jpeg
 
+- image: nptel-coordinators-visit.jpeg
+  caption: "Visit from NPTEL coordinators and SPOCs"
+  detail: "Discussion with NPTEL institute-level coordinators, Single Points of Contact (SPOCs) and TA"
+  type: visit
+  date: "November 2026"
+
 - caption: "Visit from Prof. Ravi Sundaram and Prof. C. Pandu Rangan"
   detail: "Distinguished lecture and fireside chat, \"AI topped JEE. Now what?\", in Senate Hall"
   type: visit
