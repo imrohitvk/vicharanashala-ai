@@ -294,7 +294,7 @@ The 69 puzzle types are grouped into six areas on the home page.
   <div class="stat"><span class="stat-number">69</span><span class="stat-label">Puzzle Types</span></div>
   <div class="stat"><span class="stat-number">6</span><span class="stat-label">Topic Areas</span></div>
   <div class="stat"><span class="stat-number">7</span><span class="stat-label">Gym Drills</span></div>
-  <div class="stat"><span class="stat-number">25+</span><span class="stat-label">Open-Source Contributors</span></div>
+  <div class="stat"><span class="stat-number">50+</span><span class="stat-label">Open-Source Contributors</span></div>
 </div>
 
 <script>
@@ -396,6 +396,8 @@ The 69 puzzle types are grouped into six areas on the home page.
   });
 })();
 </script>
+
+More than 50 people have contributed code to Tenali on GitHub. Some of them are listed below.
 
 <div class="tnl-marquee tnl-contrib-marquee" id="tnl-contrib-marquee">
   <button class="tnl-marquee-arrow tnl-marquee-arrow--left" id="tnl-contrib-left" aria-label="Scroll contributors left"><i class="ph ph-caret-left"></i></button>
